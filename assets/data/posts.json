@@ -1,0 +1,418 @@
+[
+ {
+  "id": "gst-health-check",
+  "type": "Article",
+  "date": "2026-11-03",
+  "read": "6 min",
+  "desk": "GST Desk",
+  "p": "taxation",
+  "glyph": "GST",
+  "title": "The GST year-end health check: seven things to reconcile before 31 December",
+  "ex": "Input tax credit for FY 2025-26 can only be claimed until 30 November 2026, and the annual return follows a month later. Here is the order we work in.",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "The GST annual cycle closes in two steps. Any input tax credit for FY 2025-26 that you have not claimed must be claimed by **30 November 2026**, and the annual return in GSTR-9 (with the GSTR-9C reconciliation where it applies) is due by **31 December 2026**. Run these checks now and both deadlines become routine."
+   },
+   {
+    "t": "h3",
+    "text": "The checklist"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "**Match GSTR-2B with your purchase register.** Chase suppliers whose invoices are missing before the credit window closes.",
+     "**Claim missed credit before 30 November.** After that date, credit for the year is lost for good.",
+     "**Reverse credit on unpaid bills.** Credit on invoices not paid within 180 days has to be reversed, with interest, until you pay.",
+     "**Reconcile GSTR-1 with GSTR-3B.** Differences between declared sales and tax paid are the most common trigger for notices.",
+     "**Review rate changes since GST 2.0.** Rates were rationalised from 22 September 2025. Check that billing masters and HSN mapping were updated on time.",
+     "**Confirm e-invoicing applicability.** Businesses with aggregate turnover above ₹5 crore in any year from 2017-18 must issue e-invoices.",
+     "**Prepare the annual return early.** Draft GSTR-9 from reconciled books, not from the portal's auto-populated figures."
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Our GST Desk runs this review as a fixed-scope engagement and files the annual return once the books are clean."
+   }
+  ],
+  "topic": "gst"
+ },
+ {
+  "id": "labour-codes-year-one",
+  "type": "Article",
+  "date": "2026-11-02",
+  "read": "5 min",
+  "desk": "HR & Labour Desk",
+  "p": "hr",
+  "glyph": "4 Codes",
+  "title": "One year of the Labour Codes: an employer's checklist",
+  "ex": "The four Labour Codes took effect on 21 November 2025 and replaced 29 central labour laws. Many employers updated payroll but not their paperwork.",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "India's four Labour Codes, on Wages, Industrial Relations, Social Security, and Occupational Safety, Health and Working Conditions, came into force on **21 November 2025**. Together they replaced 29 central labour laws. A year in, these are the gaps we still find most often."
+   },
+   {
+    "t": "h3",
+    "text": "Five things to check"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "**The 50% wage rule.** Basic pay and dearness allowance generally need to make up at least half of total remuneration. Where excluded allowances exceed 50%, the excess counts as wages for PF, gratuity and bonus.",
+     "**Appointment letters.** Every worker should have a written appointment letter setting out the terms of employment.",
+     "**Fixed-term employees.** They become eligible for gratuity after one year of continuous service.",
+     "**Gig and platform workers.** Aggregators have social security contribution obligations under the Social Security Code.",
+     "**State rules.** Many obligations depend on rules notified by each state, so the answer varies by where your establishments are."
+    ]
+   },
+   {
+    "t": "p",
+    "text": "We review salary structures, contracts and registers against the Codes and give you a prioritised fix list."
+   }
+  ],
+  "topic": "compliance"
+ },
+ {
+  "id": "income-tax-act-2025",
+  "type": "Article",
+  "date": "2026-10-28",
+  "read": "5 min",
+  "desk": "Tax Desk",
+  "p": "taxation",
+  "glyph": "2025",
+  "title": "The Income-tax Act, 2025 is here. What changes for your business?",
+  "ex": "The new Act replaced the 1961 law on 1 April 2026. Rates mostly carry over, but the structure, language and section numbers are new.",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "The Income-tax Act, 2025 came into force on **1 April 2026**, replacing the Income-tax Act, 1961. Most rates and concepts carry over. The language, structure and section numbers do not, and that touches more of your paperwork than you might expect."
+   },
+   {
+    "t": "h3",
+    "text": "What is different"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "**A single \"tax year\".** The new Act uses one tax year in place of the old pairing of previous year and assessment year.",
+     "**New section numbers.** Provisions have been consolidated and renumbered. Contracts, invoices, payroll settings and policies that quote old sections need review.",
+     "**Two laws for a while.** Returns, assessments and appeals for periods before 1 April 2026 continue under the 1961 Act, so finance teams will work with both."
+    ]
+   },
+   {
+    "t": "h3",
+    "text": "What to do this quarter"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "Update TDS and TCS mapping in your ERP and payroll tools.",
+     "Review agreements with tax gross-up, withholding and indemnity clauses.",
+     "Brief your team on how pending proceedings are handled."
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Our Tax Desk runs transition reviews for companies, firms and professionals."
+   }
+  ],
+  "topic": "compliance"
+ },
+ {
+  "id": "dpdp-roadmap",
+  "type": "Article",
+  "date": "2026-10-20",
+  "read": "6 min",
+  "desk": "Technology & Data Desk",
+  "p": "technology",
+  "glyph": "DPDP",
+  "title": "DPDP Rules: a practical roadmap before the deadlines land",
+  "ex": "The Digital Personal Data Protection Rules were notified on 14 November 2025 and roll out over 12 to 18 months. Six steps to be ready.",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "The Digital Personal Data Protection Rules, 2025 were notified on **14 November 2025**, giving effect to the DPDP Act, 2023. Obligations roll out in phases over 12 to 18 months, so most businesses face the core requirements in 2027. Penalties under the Act run up to ₹250 crore, so the preparation time matters."
+   },
+   {
+    "t": "h3",
+    "text": "Six steps"
+   },
+   {
+    "t": "ol",
+    "items": [
+     "**Map your data.** List what personal data you collect, why, where it is stored and who can see it.",
+     "**Rewrite consent notices.** Use clear, itemised language and give people an easy way to withdraw consent.",
+     "**Plan for breaches.** Decide who informs the Data Protection Board and affected individuals, and how fast.",
+     "**Set retention limits.** Delete data you no longer need for the purpose it was collected for.",
+     "**Handle children's data carefully.** Verifiable parental consent is required for users under 18.",
+     "**Fix vendor contracts.** Processors who handle data for you need written obligations that match yours."
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Our technology and legal teams deliver DPDP readiness together, from data mapping to privacy policies."
+   }
+  ],
+  "topic": "growth"
+ },
+ {
+  "id": "entity-choice",
+  "type": "Article",
+  "date": "2026-10-14",
+  "read": "4 min",
+  "desk": "Corporate Desk",
+  "p": "registrations",
+  "glyph": "LLP",
+  "title": "Private limited, LLP or OPC? Choosing your structure",
+  "ex": "The right entity depends on who owns it, how you plan to raise money and how much compliance you are willing to carry.",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Most new ventures choose between three structures. Each gives limited liability. They differ in ownership, fundraising and the compliance they bring."
+   },
+   {
+    "t": "h3",
+    "text": "Private limited company"
+   },
+   {
+    "t": "p",
+    "text": "The default for anyone planning to raise equity or offer ESOPs. It needs at least two directors and two shareholders, holds board meetings and is audited every year regardless of size."
+   },
+   {
+    "t": "h3",
+    "text": "Limited liability partnership"
+   },
+   {
+    "t": "p",
+    "text": "Lighter to run. An LLP needs an audit only when turnover exceeds ₹40 lakh or contribution exceeds ₹25 lakh. It suits professional firms and family businesses, but institutional investors rarely invest in LLPs."
+   },
+   {
+    "t": "h3",
+    "text": "One person company"
+   },
+   {
+    "t": "p",
+    "text": "Limited liability for a single founder, with a nominee named at incorporation. When you bring in co-founders or investors, it converts to a private limited company."
+   },
+   {
+    "t": "h3",
+    "text": "A simple rule"
+   },
+   {
+    "t": "p",
+    "text": "If outside equity is in your plan, start as a private limited company. If it is not, an LLP usually costs less to maintain. We compare the numbers for your case before you file."
+   }
+  ],
+  "topic": "growth"
+ },
+ {
+  "id": "trademark-first",
+  "type": "Article",
+  "date": "2026-09-30",
+  "read": "4 min",
+  "desk": "IP Desk",
+  "p": "ip",
+  "glyph": "™",
+  "title": "File your trademark before you launch",
+  "ex": "In India, the first to file usually wins disputes over similar marks. A filing costs far less than a rebrand.",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Founders often spend months on a name, a logo and a domain, then launch without filing a trademark. If someone files a similar mark first, the cost of a dispute or a forced rebrand is far higher than the cost of filing."
+   },
+   {
+    "t": "h3",
+    "text": "How it works"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "**Search first.** Check the Trade Marks Registry for identical and similar marks in your classes.",
+     "**Pick your classes.** India follows the Nice Classification of 45 classes: 34 for goods and 11 for services.",
+     "**File early.** The filing date establishes your priority, even while examination is pending.",
+     "**Use the right symbol.** Use ™ once you have filed. Use ® only after registration.",
+     "**Renew every ten years.** Registration lasts ten years and can be renewed indefinitely."
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Individuals, startups and small enterprises pay lower official fees. Our IP Desk runs the search, files the application and replies to objections."
+   }
+  ],
+  "topic": "growth"
+ },
+ {
+  "id": "news-itr-extension",
+  "type": "News",
+  "date": "2026-09-29",
+  "read": "2 min",
+  "desk": "Tax Desk",
+  "p": "taxation",
+  "glyph": "21·11",
+  "title": "CBDT extends ITR due date for audit cases to 21 November 2026",
+  "ex": "Tax audit reports for AY 2026-27 are now due by 21 October 2026 and the related income-tax returns by 21 November 2026.",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "The Central Board of Direct Taxes has extended two due dates for assessment year 2026-27. The tax audit report is now due by **21 October 2026**, and the income-tax return for taxpayers whose accounts require audit is due by **21 November 2026**."
+   },
+   {
+    "t": "h3",
+    "text": "What it means for you"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Audit cases have three more weeks to file, but the portal is busiest in the final days. File as soon as the audit is signed.",
+     "Check whether interest applies to any balance tax that remains unpaid.",
+     "Returns for non-audit taxpayers are not covered by this extension."
+    ]
+   }
+  ],
+  "topic": "gst"
+ },
+ {
+  "id": "news-mca-extension",
+  "type": "News",
+  "date": "2026-10-27",
+  "read": "2 min",
+  "desk": "Corporate Desk",
+  "p": "compliances",
+  "glyph": "AOC-4",
+  "title": "MCA extends AOC-4 and MGT-7 timelines for FY 2025-26",
+  "ex": "Companies can file financial statements by 31 December 2026 and annual returns by 31 January 2027.",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "The Ministry of Corporate Affairs has relaxed the timelines for annual filings for FY 2025-26. Financial statements in **AOC-4** can be filed by **31 December 2026**, and annual returns in **MGT-7 or MGT-7A** by **31 January 2027**."
+   },
+   {
+    "t": "h3",
+    "text": "What it means for you"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Use the extra time to close audit points and board approvals, not to delay the filing.",
+     "Read the circular for the exact conditions on additional fees.",
+     "Other event-based filings, such as ADT-1 and DIR-12, keep their own timelines."
+    ]
+   }
+  ],
+  "topic": "compliance"
+ },
+ {
+  "id": "news-ita-in-force",
+  "type": "News",
+  "date": "2026-04-01",
+  "read": "1 min",
+  "desk": "Tax Desk",
+  "p": "taxation",
+  "glyph": "1·4·26",
+  "title": "The Income-tax Act, 2025 comes into force",
+  "ex": "From 1 April 2026, the Income-tax Act, 2025 replaces the Income-tax Act, 1961.",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "The Income-tax Act, 2025 came into force on **1 April 2026** and replaces the Income-tax Act, 1961. Proceedings for earlier periods continue under the old Act. Read our article on what changes for businesses for a transition checklist."
+   }
+  ],
+  "topic": "compliance"
+ },
+ {
+  "id": "pod-1",
+  "type": "Podcast",
+  "date": "",
+  "read": "Season 1 · Episode 1",
+  "desk": "Corporate Desk",
+  "p": "registrations",
+  "glyph": "",
+  "title": "The Knack, Ep. 1: A founder's first 90 days",
+  "ex": "Entity, bank account, GST, Udyam, trademark and a founders' agreement. The order that saves money and rework.",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "In our first episode we walk through the first 90 days of a new venture, in the order we recommend to founders."
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Choosing between a private limited company, LLP and OPC",
+     "Bank accounts, PAN, TAN and GST registration",
+     "Udyam and Startup India recognition",
+     "Filing your trademark before you launch",
+     "Why a founders' agreement matters on day one"
+    ]
+   },
+   {
+    "t": "note",
+    "text": "Audio for The Knack is being produced. Episode notes are published here first."
+   }
+  ],
+  "topic": "podcast"
+ },
+ {
+  "id": "pod-2",
+  "type": "Podcast",
+  "date": "",
+  "read": "Season 1 · Episode 2",
+  "desk": "Export Desk",
+  "p": "export-import",
+  "glyph": "",
+  "title": "The Knack, Ep. 2: Exporting from India, step by step",
+  "ex": "IEC, RCMC, LUT, RoDTEP and FEMA realisation timelines, explained for a first-time exporter.",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "A practical walk-through for businesses shipping their first export order."
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Getting your IEC and the right RCMC",
+     "Exporting without paying IGST under a Letter of Undertaking",
+     "Claiming RoDTEP and duty drawback",
+     "Realising export proceeds within FEMA timelines"
+    ]
+   },
+   {
+    "t": "note",
+    "text": "Audio for The Knack is being produced. Episode notes are published here first."
+   }
+  ],
+  "topic": "podcast"
+ },
+ {
+  "id": "pod-3",
+  "type": "Podcast",
+  "date": "",
+  "read": "Season 1 · Episode 3",
+  "desk": "Wealth Desk",
+  "p": "financial-planning",
+  "glyph": "",
+  "title": "The Knack, Ep. 3: Money, mapped",
+  "ex": "Emergency funds, term and health cover, goal-based SIPs and retirement. A family financial plan in one sitting.",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "How we build a 360-degree financial plan for a family."
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Sizing an emergency fund",
+     "Term life and health cover before investments",
+     "Goal-based SIPs for education and home",
+     "NPS, PPF and EPF for retirement",
+     "Wills and nominations"
+    ]
+   },
+   {
+    "t": "note",
+    "text": "Audio for The Knack is being produced. Episode notes are published here first."
+   }
+  ],
+  "topic": "podcast"
+ }
+]
