@@ -43,7 +43,7 @@ const List<TeamMember> kNetwork = [
   // TeamMember(name: 'Jadhav', role: 'Food & cefeteria', practices: ['Food-court'], group: 'trade'),
   // TeamMember(name: 'Ravi', role: 'Food & cefeteria', practices: ['Food-court'], group: 'trade'),
 
-   TeamMember(name: 'Jadhav', role: 'food ', practices: ['export-import'], group: 'cant'),
+  TeamMember(name: 'Jadhav', role: 'Food & Cefeteria', practices: ['food-court'], group: 'cant'),
 ];
 
 const List<List<String>> kTeamGroups = [

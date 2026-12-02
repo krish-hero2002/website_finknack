@@ -216,8 +216,10 @@ class _MemberCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final w = screenWidth(context);
-    final first = AppData.category(member.practices.first)!;
-    final tone = toneOf(first.tone);
+    // Practices may include tags that are not service areas (e.g. 'food-court'):
+    // those show as plain labels, and the card falls back to the member's tone.
+    final first = member.practices.isEmpty ? null : AppData.category(member.practices.first);
+    final tone = toneOf(first?.tone ?? member.tone);
     return TiltHover(
       maxAngle: 0.07,
       builder: (context, hover) => AnimatedContainer(
@@ -261,7 +263,7 @@ class _MemberCard extends StatelessWidget {
               children: [
                 for (final id in member.practices)
                   InkWell(
-                    onTap: () => go(context, '/services/$id'),
+                    onTap: AppData.category(id) == null ? null : () => go(context, '/services/$id'),
                     borderRadius: BorderRadius.circular(999),
                     child: Container(
                       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
@@ -270,7 +272,7 @@ class _MemberCard extends StatelessWidget {
                         borderRadius: BorderRadius.circular(999),
                         border: Border.all(color: C.line),
                       ),
-                      child: Text(AppData.category(id)?.short ?? id,
+                      child: Text(AppData.category(id)?.short ?? _tagLabel(id),
                           style: sans(12, color: C.violet600, weight: FontWeight.w800, height: 1.2)),
                     ),
                   ),
@@ -282,13 +284,20 @@ class _MemberCard extends StatelessWidget {
               kind: BtnKind.navy,
               compact: true,
               onPressed: () => goContact(context,
-                  categoryId: first.id, message: 'I would like to consult ${member.name} (${member.role}) about: '),
+                  categoryId: first?.id, message: 'I would like to consult ${member.name} (${member.role}) about: '),
             ),
           ],
         ),
       ),
     );
   }
+
+  /// 'food-court' -> 'Food Court'
+  static String _tagLabel(String id) => id
+      .split(RegExp(r'[-_\s]+'))
+      .where((p) => p.isNotEmpty)
+      .map((p) => p[0].toUpperCase() + p.substring(1))
+      .join(' ');
 }
 
 class _JoinBand extends StatelessWidget {
