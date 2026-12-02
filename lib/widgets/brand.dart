@@ -68,10 +68,10 @@ class Brand extends StatelessWidget {
   final bool compact;
   final bool wrapName;
 
+  static const _taglineColor = Color(0xFFE6E3FF);
+
   @override
   Widget build(BuildContext context) {
-    final nameSize = compact ? 15.5 : 19.0;
-    final line = Container(width: compact ? 0 : 12, height: 1, color: C.gold500);
     return MouseRegion(
       cursor: onTap != null ? SystemMouseCursors.click : MouseCursor.defer,
       child: GestureDetector(
@@ -81,37 +81,59 @@ class Brand extends StatelessWidget {
           children: [
             LogoMark(height: compact ? 34 : 42),
             SizedBox(width: compact ? 8 : 12),
-            Flexible(
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(SiteConfig.firmName,
-                      softWrap: wrapName,
-                      overflow: wrapName ? TextOverflow.visible : TextOverflow.fade,
-                      style: serif(nameSize, color: Colors.white, height: 1.1)),
-                  const SizedBox(height: 4),
-                  Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      line,
-                      SizedBox(width: compact ? 0 : 6),
-                      Flexible(
-                        child: Text(SiteConfig.tagline,
-                            overflow: TextOverflow.ellipsis,
-                            style: sans(compact ? 9 : 11,
-                                color: const Color(0xFFE6E3FF), weight: FontWeight.w600, style: FontStyle.italic, height: 1.2)),
-                      ),
-                      SizedBox(width: compact ? 0 : 6),
-                      line,
-                    ],
-                  ),
-                ],
-              ),
-            ),
+            Flexible(child: compact ? _compactText() : _fullText()),
           ],
         ),
       ),
+    );
+  }
+
+  /// Phones: the full name and tagline, each on one line, shrunk together to
+  /// fit the space beside the menu button instead of being cut off.
+  Widget _compactText() {
+    return FittedBox(
+      fit: BoxFit.scaleDown,
+      alignment: Alignment.centerLeft,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(SiteConfig.firmName, maxLines: 1, style: serif(15.5, color: Colors.white, height: 1.1)),
+          const SizedBox(height: 4),
+          Text(SiteConfig.tagline,
+              maxLines: 1,
+              style: sans(9, color: _taglineColor, weight: FontWeight.w600, style: FontStyle.italic, height: 1.2)),
+        ],
+      ),
+    );
+  }
+
+  Widget _fullText() {
+    final line = Container(width: 12, height: 1, color: C.gold500);
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(SiteConfig.firmName,
+            softWrap: wrapName,
+            overflow: wrapName ? TextOverflow.visible : TextOverflow.fade,
+            style: serif(19, color: Colors.white, height: 1.1)),
+        const SizedBox(height: 4),
+        Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            line,
+            const SizedBox(width: 6),
+            Flexible(
+              child: Text(SiteConfig.tagline,
+                  overflow: TextOverflow.ellipsis,
+                  style: sans(11, color: _taglineColor, weight: FontWeight.w600, style: FontStyle.italic, height: 1.2)),
+            ),
+            const SizedBox(width: 6),
+            line,
+          ],
+        ),
+      ],
     );
   }
 }
