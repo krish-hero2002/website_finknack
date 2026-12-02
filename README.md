@@ -14,11 +14,9 @@ The firm's website, built with Flutter for the web. Every push to `main` builds 
 ## One-time setup on GitHub
 1. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
 2. Push to `main` (or open **Actions → Build and publish website → Run workflow**). The first build takes about 4 minutes.
-3. The site is now live at **https://krish-hero2002.github.io/website_finknack/**.
+3. **Settings → Pages → Custom domain:** enter `finknackadvisors.com`, Save, then tick **Enforce HTTPS** once the DNS check passes.
 
-## Adding a custom domain later
-1. Add a file named `CNAME` at the repo root containing just the domain (for example `fin-knack.com`) and push. The build then switches the site to the domain root automatically.
-2. **Settings → Pages → Custom domain:** enter the same domain, Save, then tick **Enforce HTTPS** once the DNS check passes.
+The site lives at **https://finknackadvisors.com**. The domain is set in the `CNAME` file at the repo root; delete that file to serve the site from `https://krish-hero2002.github.io/website_finknack/` instead.
 
 ## Namecheap DNS (Domain List → Manage → Advanced DNS)
 Delete the default parking records, then add:
